@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusAI — Reusable AI SaaS Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Nexus<span>AI</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#demo">Live Demo</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#pricing" class="btn btn-primary btn-sm">Get Started</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">✨ v2.0 Now Available</span>
+      <h1>Turn Raw Ideas Into Production Copy in Seconds</h1>
+      <p>The all-in-one AI workspace built for founders, marketers, and developers. Ship faster with zero prompt engineering.</p>
+      <div class="hero-actions">
+        <a href="#demo" class="btn btn-primary">Try Live Demo</a>
+        <a href="#pricing" class="btn btn-secondary">View Pricing</a>
+      </div>
+
+      <!-- INTERACTIVE DEMO BOX -->
+      <div class="demo-card" id="demo">
+        <div class="demo-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="demo-title">Interactive Prompt Sandbox</span>
+        </div>
+        <div class="demo-body">
+          <div class="demo-controls">
+            <select id="promptSelect">
+              <option value="saas">Generate SaaS Headline</option>
+              <option value="email">Write Cold Outreach Email</option>
+              <option value="code">Explain Regex Pattern</option>
+            </select>
+            <button id="runDemoBtn" class="btn btn-primary btn-sm">Generate ✨</button>
+          </div>
+          <div class="demo-output" id="demoOutput">
+            Select a prompt above and click "Generate" to preview how your AI tool responds...
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES (BENTO GRID) -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Built for Speed and Scale</h2>
+        <p>Everything your users need to automate daily workflows.</p>
+      </div>
+      <div class="bento-grid">
+        <div class="card">
+          <h3>⚡ Instant Streaming</h3>
+          <p>Sub-second token delivery keeps your users engaged without waiting on loading spinners.</p>
+        </div>
+        <div class="card">
+          <h3>🔒 Enterprise Privacy</h3>
+          <p>Zero data retention policy. Your prompts and outputs are never used to train third-party models.</p>
+        </div>
+        <div class="card">
+          <h3>🔌 1-Click API Export</h3>
+          <p>Export any workflow directly into a clean REST endpoint ready for production apps.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING SECTION -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>Simple, Credit-Based Pricing</h2>
+        <div class="billing-toggle">
+          <span>Monthly</span>
+          <label class="switch">
+            <input type="checkbox" id="billingToggle">
+            <span class="slider"></span>
+          </label>
+          <span>Yearly <span class="discount-tag">Save 20%</span></span>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="card price-card">
+          <h3>Starter</h3>
+          <div class="price">$<span class="amount" data-monthly="19" data-yearly="15">19</span><small>/mo</small></div>
+          <p>For solo builders testing ideas.</p>
+          <ul>
+            <li>✓ 10,000 AI Credits / mo</li>
+            <li>✓ Standard Response Speed</li>
+            <li>✓ Email Support</li>
+          </ul>
+          <a href="#" class="btn btn-secondary full-width">Choose Starter</a>
+        </div>
+
+        <div class="card price-card featured">
+          <div class="popular-badge">Most Popular</div>
+          <h3>Pro</h3>
+          <div class="price">$<span class="amount" data-monthly="49" data-yearly="39">49</span><small>/mo</small></div>
+          <p>For growing teams and startups.</p>
+          <ul>
+            <li>✓ 100,000 AI Credits / mo</li>
+            <li>✓ Priority Fast Queue</li>
+            <li>✓ Full API Access</li>
+          </ul>
+          <a href="#" class="btn btn-primary full-width">Choose Pro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section" id="faq">
+    <div class="container faq-container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Can I cancel my subscription anytime? <span>+</span></button>
+        <div class="faq-answer">Yes. You can cancel with one click from your dashboard and keep access until the end of your billing cycle.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Do unused credits roll over? <span>+</span></button>
+        <div class="faq-answer">Pro plan credits roll over for up to 60 days so you never lose value during quieter months.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 NexusAI. Built with clean HTML, CSS & JS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
