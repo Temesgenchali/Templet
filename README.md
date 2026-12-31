@@ -1,6 +1,6 @@
 
-#templet
-# NexusAI — SaaS & AI Tool Landing Page Template
+#template
+# TemeAI — SaaS & AI Tool Landing Page Template
 
 A lightweight, conversion-focused landing page template built with **Vanilla HTML5, CSS3, and JavaScript**. Designed for AI wrappers, micro-SaaS founders, and developer tools that need to launch fast with zero build steps or framework dependencies.
 
@@ -20,7 +20,7 @@ A lightweight, conversion-focused landing page template built with **Vanilla HTM
 ## 📁 Folder Structure
 
 ```text
-nexusai-template/
+Temeai-template/
 ├── index.html      # Main page structure and content
 ├── style.css       # Theme variables, layout, and responsive styles
 ├── script.js       # Mobile menu, demo sandbox, pricing toggle, and FAQ logic
